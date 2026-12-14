@@ -5,13 +5,13 @@ Prototype web statique mobile-first pour les mini-jeux Secret Santa. Aucun paque
 ## Contenu
 
 - `portraits.js` contient les 36 profils et génère trois variantes caricaturales en SVG par personne.
-- `jesuis-data.js` contient les 50 fiches d'entreprises du quiz « Je suis », préparées à partir des CSV sectoriels du dossier `Jesuis`.
+- `jesuis-data.js` et `jesuis-extra-data.js` contiennent les 200 fiches d'entreprises du quiz « Je suis », préparées à partir des CSV sectoriels du dossier `Jesuis`.
 - `app.js` gère les deux jeux proposés : Trait pour Trait et Je suis, ainsi que leurs scores et classements locaux.
 - `styles.css` contient l'interface responsive.
 
 Depuis l'accueil, choisis l'un des deux jeux. Les records et les tops 10 sont conservés séparément dans le navigateur.
 
-La galerie permet de voir les 108 variantes de portraits et de télécharger chaque SVG individuellement.
+La galerie permet de voir les 108 variantes de portraits et de télécharger chaque SVG individuellement. La musique d'arcade est générée par le navigateur et s'active avec le bouton **MUSIQUE**.
 
 ## Publier sur GitHub Pages
 
@@ -19,7 +19,7 @@ GitHub Pages héberge gratuitement cette version statique. Une fois publiée, en
 
 1. Décompresse `Michel-Arcade-Mobile.zip` sur ton ordinateur.
 2. Connecte-toi à [GitHub](https://github.com/) et crée un dépôt, par exemple `michel-arcade`. Pour que le site soit accessible à tous avec un compte GitHub gratuit, choisis un dépôt public.
-3. Dans le dépôt, clique sur **Add file** puis **Upload files**. Ajoute à la racine les cinq fichiers de l'application : `index.html`, `styles.css`, `app.js`, `portraits.js` et `jesuis-data.js`. Tu peux aussi ajouter ce `README.md`.
+3. Dans le dépôt, clique sur **Add file** puis **Upload files**. Ajoute à la racine les fichiers de l'application : `index.html`, `styles.css`, `app.js`, `portraits.js`, `jesuis-data.js` et `jesuis-extra-data.js`. Tu peux aussi ajouter ce `README.md`.
 4. Clique sur **Commit changes** pour enregistrer les fichiers.
 5. Dans le dépôt, ouvre **Settings** puis **Pages**. Sous **Build and deployment**, choisis **Deploy from a branch**. Sélectionne la branche `main` et le dossier `/(root)`, puis clique sur **Save**.
 6. Attends que la publication soit terminée. L'adresse du site apparaît dans **Settings > Pages** ; elle ressemble à `https://TON-NOM.github.io/michel-arcade/`.

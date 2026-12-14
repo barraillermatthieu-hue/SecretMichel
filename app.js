@@ -1,6 +1,6 @@
 (() => {
   const members = window.TeamPortraits.members;
-  const clueCards = window.JeSuisCards;
+  const clueCards = [...window.JeSuisCards, ...window.JeSuisAdditionalCards];
   const STORAGE_KEY = "santa-arcade-scoreboards-v1";
   const LEGACY_STORAGE_KEY = "trait-pour-trait-v1";
   const MODE_TRAIT = "trait-pour-trait";
@@ -8,6 +8,8 @@
   const ROUND_SECONDS = 15;
   const CLUE_SECONDS = 3;
   const BUZZ_SECONDS = 5;
+  const MUSIC_MELODY = [523.25, 659.25, 783.99, null, 659.25, 783.99, 880, null, 523.25, 659.25, 783.99, 1046.5, 880, 783.99, 659.25, null];
+  const MUSIC_BASS = [130.81, null, null, null, 174.61, null, null, null, 196, null, null, null, 164.81, null, null, null];
   const modes = [MODE_TRAIT, MODE_JE_SUIS];
   const screens = {
     home: document.getElementById("home-screen"),
@@ -28,6 +30,9 @@
   let maximaFlightFrame = 0;
   let activeLeaderboardMode = MODE_TRAIT;
   let storage = createDefaultStorage();
+  let musicAudio = null;
+  let musicTimer = 0;
+  let musicStep = 0;
 
   function createDefaultStorage() {
     return {
@@ -148,6 +153,71 @@
     if ("vibrate" in navigator) navigator.vibrate(pattern);
   }
 
+  function playMusicTone(frequency, duration, volume, type) {
+    const oscillator = musicAudio.createOscillator();
+    const gain = musicAudio.createGain();
+    const start = musicAudio.currentTime;
+    oscillator.type = type;
+    oscillator.frequency.value = frequency;
+    gain.gain.setValueAtTime(0.0001, start);
+    gain.gain.exponentialRampToValueAtTime(volume, start + 0.015);
+    gain.gain.exponentialRampToValueAtTime(0.0001, start + duration);
+    oscillator.connect(gain);
+    gain.connect(musicAudio.destination);
+    oscillator.start(start);
+    oscillator.stop(start + duration + 0.01);
+  }
+
+  function playMusicStep() {
+    if (!musicAudio || musicAudio.state !== "running") return;
+    const step = musicStep % MUSIC_MELODY.length;
+    if (MUSIC_MELODY[step]) playMusicTone(MUSIC_MELODY[step], 0.2, 0.035, "triangle");
+    if (MUSIC_BASS[step]) playMusicTone(MUSIC_BASS[step], 0.32, 0.045, "sine");
+    musicStep++;
+  }
+
+  async function toggleMusic() {
+    const button = $("music-toggle");
+    if (musicTimer) {
+      window.clearInterval(musicTimer);
+      musicTimer = 0;
+      try {
+        await musicAudio.suspend();
+      } catch (error) {
+        console.error("Impossible de mettre la musique en pause.", error);
+        button.textContent = "MUSIQUE INDISPONIBLE";
+        button.setAttribute("aria-pressed", "false");
+        return;
+      }
+      button.textContent = "♫ MUSIQUE : OFF";
+      button.setAttribute("aria-pressed", "false");
+      return;
+    }
+
+    const AudioContextConstructor = window.AudioContext || window.webkitAudioContext;
+    if (!AudioContextConstructor) {
+      button.textContent = "MUSIQUE NON DISPONIBLE";
+      button.disabled = true;
+      return;
+    }
+    if (!musicAudio) musicAudio = new AudioContextConstructor();
+    button.disabled = true;
+    try {
+      await musicAudio.resume();
+    } catch (error) {
+      console.error("Impossible de démarrer la musique.", error);
+      button.textContent = "MUSIQUE INDISPONIBLE";
+      button.disabled = false;
+      return;
+    }
+    musicStep = 0;
+    playMusicStep();
+    musicTimer = window.setInterval(playMusicStep, 250);
+    button.textContent = "♫ MUSIQUE : ON";
+    button.setAttribute("aria-pressed", "true");
+    button.disabled = false;
+  }
+
   function shuffle(items) {
     const result = items.slice();
     for (let index = result.length - 1; index > 0; index--) {
@@ -157,7 +227,7 @@
     return result;
   }
 
-  function startGame(mode, duoPlayerNames) {
+  function startGame(mode) {
     stopTimers();
     const isJeSuis = mode === MODE_JE_SUIS;
     const savedPlayerName = syncPlayerName();
@@ -1128,7 +1198,7 @@
     $("end-message").textContent = gameOver
       ? "Tes trois vies sont épuisées. Prêt·e pour la revanche ?"
       : state.mode === MODE_JE_SUIS
-        ? "Les 50 fiches sont passées. On rejoue ?"
+        ? `Les ${clueCards.length} fiches sont passées. On rejoue ?`
         : "Toute l'équipe est passée. On relance une partie ?";
     $("final-score").textContent = String(state.score).padStart(4, "0");
     $("record-message").textContent = isRecord
@@ -1218,6 +1288,7 @@
 
   $("home-portrait").innerHTML = members[0].portrait(2, false);
   $("start-button").addEventListener("click", () => startGame(MODE_TRAIT));
+  $("je-suis-start-button").querySelector("span").textContent = `JE SUIS... · ${clueCards.length} FICHES`;
   $("je-suis-start-button").addEventListener("click", () => startGame(MODE_JE_SUIS));
   $("replay-button").addEventListener("click", () => {
     const mode = state ? state.mode : MODE_TRAIT;
@@ -1235,6 +1306,7 @@
   $("leaderboard-back").addEventListener("click", () => showScreen("home"));
   $("player-name").addEventListener("change", syncPlayerName);
   $("gallery-button").addEventListener("click", showGallery);
+  $("music-toggle").addEventListener("click", toggleMusic);
   $("gallery-back").addEventListener("click", () => showScreen("home"));
   loadStorage();
 })();
