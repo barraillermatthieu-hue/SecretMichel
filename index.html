@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101124">
+  <title>Michel Arcade — Secret Santa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Accueil Michel Arcade">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>MICHEL<span class="brand-light"> ARCADE</span></span>
+      </a>
+      <div class="top-score">
+        <span id="top-best-label">RECORD · TRAIT</span>
+        <strong id="top-best">0000</strong>
+      </div>
+    </header>
+
+    <section id="home-screen" class="screen home-screen">
+      <div class="eyebrow"><span class="live-dot"></span> ÉDITION SECRET SANTA · 01 / 02</div>
+      <h1>Trait pour<br><span>Trait.</span></h1>
+      <p class="intro">Deux jeux d'arcade autour des portraits et du quiz.</p>
+      <div class="home-art" aria-hidden="true">
+        <div class="art-rays"></div>
+        <div id="home-portrait" class="home-portrait"></div>
+        <span class="sticker sticker-left">C'EST QUI ?</span>
+        <span class="sticker sticker-right">✦ +300</span>
+      </div>
+      <div class="home-stats">
+        <div><strong>36</strong><span>PORTRAITS</span></div>
+        <div><strong>3</strong><span>VIES</span></div>
+        <div><strong>15<span class="small-unit">s</span></strong><span>PAR TOUR</span></div>
+      </div>
+      <label class="player-label" for="player-name">NOM POUR LE CLASSEMENT</label>
+      <input id="player-name" class="player-input" maxlength="18" autocomplete="nickname" value="Joueur">
+      <button id="start-button" class="button button-primary">
+        <span>TRAIT POUR TRAIT · JOUER</span><span class="button-arrow" aria-hidden="true">↗</span>
+      </button>
+      <button id="je-suis-start-button" class="button button-secondary">
+        <span>JE SUIS... · 50 FICHES</span><span class="button-arrow" aria-hidden="true">↗</span>
+      </button>
+      <div class="home-leaderboards">
+        <button id="trait-top10-button" class="button button-quiet">TRAIT · TOP 10 <strong id="trait-home-best">0000</strong></button>
+        <button id="jesuis-top10-button" class="button button-quiet">JE SUIS · TOP 10 <strong id="jesuis-home-best">0000</strong></button>
+      </div>
+      <button id="gallery-button" class="button button-quiet">DÉCOUVRIR LES 108 PORTRAITS SVG</button>
+      <p class="micro-copy">Un seul téléphone · Meilleurs scores enregistrés sur cet appareil</p>
+    </section>
+
+    <section id="game-screen" class="screen game-screen hidden" aria-live="polite">
+      <div class="game-heading">
+        <button id="quit-button" class="icon-button" aria-label="Quitter la partie">←</button>
+        <div class="round-info"><span>MANCHE</span><strong id="round-number">01</strong></div>
+        <div id="lives" class="lives" aria-label="3 vies">♥ ♥ ♥</div>
+      </div>
+      <div class="game-meta">
+        <span id="timer-label">LE PORTRAIT SE DESSINE</span>
+        <span id="time-left">15.0s</span>
+      </div>
+      <div class="timer-track"><div id="timer-fill" class="timer-fill"></div></div>
+      <div class="portrait-frame">
+        <div class="portrait-stage" id="portrait-stage" data-phase="1"></div>
+        <div class="portrait-stamp">TRAIT<br>POUR<br>TRAIT</div>
+        <span id="phase-label" class="phase-label">LES PREMIERS TRAITS</span>
+      </div>
+      <div class="answer-heading">
+        <span>QUI EST-CE ?</span>
+        <span id="score-display">0000 PTS</span>
+      </div>
+      <div id="answers" class="answers"></div>
+      <div class="game-footer">
+        <span id="combo-display">SÉRIE <strong>×1</strong></span>
+        <span id="hint-display">BONNE RÉPONSE : +300 PTS</span>
+      </div>
+      <div id="feedback" class="feedback" role="status"></div>
+    </section>
+
+    <section id="je-suis-screen" class="screen je-suis-screen hidden" aria-live="polite">
+      <div class="game-heading">
+        <button id="je-suis-quit-button" class="icon-button" aria-label="Quitter la partie">←</button>
+        <div class="round-info"><span>FICHE</span><strong id="je-suis-round-number">01</strong></div>
+        <div id="je-suis-lives" class="lives" aria-label="3 vies">♥ ♥ ♥</div>
+      </div>
+      <div class="game-meta">
+        <span id="je-suis-clock-label">INDICE 1 / 5</span>
+        <span id="je-suis-time-left">3.0s</span>
+      </div>
+      <div class="timer-track"><div id="je-suis-timer-fill" class="timer-fill"></div></div>
+      <div class="clue-card">
+        <div class="clue-kicker"><span class="live-dot"></span> JE SUIS...</div>
+        <p id="je-suis-clue" class="clue-text"></p>
+        <div id="je-suis-clue-points" class="clue-points">500 PTS</div>
+      </div>
+      <button id="je-suis-buzzer" class="button button-buzzer">
+        <span>BUZZER !</span><span class="button-arrow" aria-hidden="true">↗</span>
+      </button>
+      <div id="je-suis-answers" class="answers hidden"></div>
+      <div class="answer-heading je-suis-score-row">
+        <span id="je-suis-feedback" role="status">BUZZE DÈS QUE TU AS UNE IDÉE</span>
+        <span id="je-suis-score">0000 PTS</span>
+      </div>
+      <div class="game-footer">
+        <span id="je-suis-combo">SÉRIE <strong>×1</strong></span>
+        <span id="je-suis-answer-points">JUSQU'À +500 PTS</span>
+      </div>
+    </section>
+
+    <section id="end-screen" class="screen end-screen hidden">
+      <div class="eyebrow"><span class="live-dot"></span> PARTIE TERMINÉE</div>
+      <h2 id="end-title">Bien joué !</h2>
+      <p id="end-message" class="intro">La galerie t'attend pour une nouvelle partie.</p>
+      <div class="final-score">
+        <span>SCORE FINAL</span>
+        <strong id="final-score">0000</strong>
+        <small id="record-message"></small>
+      </div>
+      <div class="end-stats">
+        <div><strong id="final-rounds">0</strong><span id="final-rounds-label">PORTRAITS VUS</span></div>
+        <div><strong id="final-combo">×1</strong><span>MEILLEURE SÉRIE</span></div>
+      </div>
+      <button id="replay-button" class="button button-primary">
+        <span>REJOUER</span><span class="button-arrow" aria-hidden="true">↗</span>
+      </button>
+      <button id="end-top10-button" class="button button-quiet">VOIR LE TOP 10</button>
+      <button id="home-button" class="button button-quiet">RETOUR À L'ACCUEIL</button>
+    </section>
+
+    <section id="leaderboard-screen" class="screen leaderboard-screen hidden">
+      <div class="gallery-heading">
+        <button id="leaderboard-back" class="icon-button" aria-label="Retour à l'accueil">←</button>
+        <div>
+          <div class="eyebrow">RECORDS LOCAUX</div>
+          <h2>Hall of<br><span>fame.</span></h2>
+        </div>
+      </div>
+      <div class="leaderboard-tabs">
+        <button id="leaderboard-trait-tab" class="leaderboard-tab">TRAIT POUR TRAIT</button>
+        <button id="leaderboard-jesuis-tab" class="leaderboard-tab">JE SUIS...</button>
+      </div>
+      <div class="leaderboard-high">
+        <span>HIGH SCORE</span><strong id="leaderboard-best">0000</strong>
+      </div>
+      <ol id="leaderboard-list" class="leaderboard-list"></ol>
+    </section>
+
+    <section id="gallery-screen" class="screen gallery-screen hidden">
+      <div class="gallery-heading">
+        <button id="gallery-back" class="icon-button" aria-label="Retour à l'accueil">←</button>
+        <div>
+          <div class="eyebrow">ATELIER DE PORTRAITS</div>
+          <h2>Les visages<br><span>de l'équipe.</span></h2>
+        </div>
+      </div>
+      <p class="intro">36 personnes · 3 variations SVG caricaturales par personne. Les portraits sont dessinés en vecteurs et pourront être découpés en éléments de jeu.</p>
+      <div id="portrait-gallery" class="portrait-gallery"></div>
+    </section>
+
+    <footer class="global-footer">
+      <span>FAIT POUR JOUER ENSEMBLE</span><span>✦</span><span>SAISON 2026</span>
+    </footer>
+  </main>
+  <script src="portraits.js"></script>
+  <script src="jesuis-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
