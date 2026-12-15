@@ -6,7 +6,15 @@ window.JeSuisAdditionalCards = [
     "country": "Luxembourg",
     "sector": "Consumer Staples",
     "industry": "Food & Staples Retailing",
-    "marketCapM": 7130
+    "marketCapM": 7130,
+    "globalQuartile": "Q1",
+    "esgNote": null,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "R?visions",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-052",
@@ -15,7 +23,14 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Energy",
     "industry": "Oil, Gas & Consumable Fuels",
-    "marketCapM": 1221
+    "marketCapM": 1221,
+    "globalQuartile": "Q1",
+    "esgNote": 2.87,
+    "q1Axes": [
+      "Valeur",
+      "Rentabilit?",
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-053",
@@ -24,16 +39,26 @@ window.JeSuisAdditionalCards = [
     "country": "Pays-Bas",
     "sector": "Consumer Staples",
     "industry": "Beverages",
-    "marketCapM": 22669
+    "marketCapM": 22669,
+    "globalQuartile": null,
+    "esgNote": 6.42,
+    "q1Axes": []
   },
   {
     "id": "jesuis-054",
     "answer": "Motor Oil (Hellas) Corinth Refineries S.A.",
     "ticker": "MORr.AT",
-    "country": "Grèce",
+    "country": "GrÃƒÂ¨ce",
     "sector": "Energy",
     "industry": "Oil, Gas & Consumable Fuels",
-    "marketCapM": 5770
+    "marketCapM": 5770,
+    "globalQuartile": "Q1",
+    "esgNote": null,
+    "q1Axes": [
+      "Valeur",
+      "R?visions",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-055",
@@ -42,7 +67,14 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Communication Services",
     "industry": "Media",
-    "marketCapM": 5640
+    "marketCapM": 5640,
+    "globalQuartile": "Q1",
+    "esgNote": 7.77,
+    "q1Axes": [
+      "Croissance",
+      "R?visions",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-056",
@@ -51,7 +83,13 @@ window.JeSuisAdditionalCards = [
     "country": "Luxembourg",
     "sector": "Consumer Staples",
     "industry": "Food Products",
-    "marketCapM": 1049
+    "marketCapM": 1049,
+    "globalQuartile": "Q1",
+    "esgNote": null,
+    "q1Axes": [
+      "Valeur",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-057",
@@ -60,7 +98,14 @@ window.JeSuisAdditionalCards = [
     "country": "Portugal",
     "sector": "Energy",
     "industry": "Oil, Gas & Consumable Fuels",
-    "marketCapM": 12075
+    "marketCapM": 12075,
+    "globalQuartile": "Q1",
+    "esgNote": 8.07,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-058",
@@ -69,7 +114,12 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Utilities",
     "industry": "Gas Utilities",
-    "marketCapM": 9323
+    "marketCapM": 9323,
+    "globalQuartile": "Q1",
+    "esgNote": 7.01,
+    "q1Axes": [
+      "Rentabilit?"
+    ]
   },
   {
     "id": "jesuis-059",
@@ -78,7 +128,13 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Communication Services",
     "industry": "Media",
-    "marketCapM": 2684
+    "marketCapM": 2684,
+    "globalQuartile": "Q1",
+    "esgNote": null,
+    "q1Axes": [
+      "Croissance",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-060",
@@ -87,7 +143,14 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Consumer Staples",
     "industry": "Food Products",
-    "marketCapM": 3666
+    "marketCapM": 3666,
+    "globalQuartile": "Q1",
+    "esgNote": null,
+    "q1Axes": [
+      "Valeur",
+      "Croissance",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-061",
@@ -96,16 +159,31 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Energy",
     "industry": "Oil, Gas & Consumable Fuels",
-    "marketCapM": 1633
+    "marketCapM": 1633,
+    "globalQuartile": "Q1",
+    "esgNote": 1.55,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-062",
     "answer": "Eurobank SA",
     "ticker": "EURBr.AT",
-    "country": "Grèce",
+    "country": "GrÃƒÂ¨ce",
     "sector": "Financials",
     "industry": "Banks",
-    "marketCapM": 17262
+    "marketCapM": 17262,
+    "globalQuartile": "Q1",
+    "esgNote": null,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "R?visions",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-063",
@@ -114,7 +192,14 @@ window.JeSuisAdditionalCards = [
     "country": "Pays-Bas",
     "sector": "Information Technology",
     "industry": "Semiconductors & Semiconductor Equipment",
-    "marketCapM": 467293
+    "marketCapM": 467293,
+    "globalQuartile": "Q1",
+    "esgNote": 9.09,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-064",
@@ -123,7 +208,13 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Utilities",
     "industry": "Independent Power and Renewable Electricity Producers",
-    "marketCapM": 45431
+    "marketCapM": 45431,
+    "globalQuartile": "Q1",
+    "esgNote": 0.0,
+    "q1Axes": [
+      "R?visions",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-065",
@@ -132,7 +223,14 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Communication Services",
     "industry": "Interactive Media & Services",
-    "marketCapM": 5927
+    "marketCapM": 5927,
+    "globalQuartile": "Q1",
+    "esgNote": 3.15,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-066",
@@ -141,7 +239,12 @@ window.JeSuisAdditionalCards = [
     "country": "Belgique",
     "sector": "Consumer Staples",
     "industry": "Beverages",
-    "marketCapM": 124121
+    "marketCapM": 124121,
+    "globalQuartile": "Q1",
+    "esgNote": 7.14,
+    "q1Axes": [
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-067",
@@ -150,7 +253,13 @@ window.JeSuisAdditionalCards = [
     "country": "Espagne",
     "sector": "Energy",
     "industry": "Oil, Gas & Consumable Fuels",
-    "marketCapM": 28709
+    "marketCapM": 28709,
+    "globalQuartile": "Q2",
+    "esgNote": 0.0,
+    "q1Axes": [
+      "Valeur",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-068",
@@ -159,7 +268,12 @@ window.JeSuisAdditionalCards = [
     "country": "Pays-Bas",
     "sector": "Financials",
     "industry": "Banks",
-    "marketCapM": 30558
+    "marketCapM": 30558,
+    "globalQuartile": "Q1",
+    "esgNote": 5.63,
+    "q1Axes": [
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-069",
@@ -168,7 +282,12 @@ window.JeSuisAdditionalCards = [
     "country": "Belgique",
     "sector": "Health Care",
     "industry": "Health Care Providers & Services",
-    "marketCapM": 1925
+    "marketCapM": 1925,
+    "globalQuartile": "Q1",
+    "esgNote": 5.9,
+    "q1Axes": [
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-070",
@@ -177,7 +296,12 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Information Technology",
     "industry": "Semiconductors & Semiconductor Equipment",
-    "marketCapM": 1884
+    "marketCapM": 1884,
+    "globalQuartile": "Q1",
+    "esgNote": 5.12,
+    "q1Axes": [
+      "Croissance"
+    ]
   },
   {
     "id": "jesuis-071",
@@ -186,7 +310,13 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Utilities",
     "industry": "Multi-Utilities",
-    "marketCapM": 65775
+    "marketCapM": 65775,
+    "globalQuartile": "Q1",
+    "esgNote": 6.73,
+    "q1Axes": [
+      "Valeur",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-072",
@@ -195,7 +325,13 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Communication Services",
     "industry": "Media",
-    "marketCapM": 1418
+    "marketCapM": 1418,
+    "globalQuartile": "Q1",
+    "esgNote": 6.31,
+    "q1Axes": [
+      "Valeur",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-073",
@@ -204,7 +340,14 @@ window.JeSuisAdditionalCards = [
     "country": "Espagne",
     "sector": "Consumer Discretionary",
     "industry": "Household Durables",
-    "marketCapM": 1950
+    "marketCapM": 1950,
+    "globalQuartile": "Q1",
+    "esgNote": 5.46,
+    "q1Axes": [
+      "Risque",
+      "R?visions",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-074",
@@ -213,7 +356,13 @@ window.JeSuisAdditionalCards = [
     "country": "Espagne",
     "sector": "Consumer Staples",
     "industry": "Food Products",
-    "marketCapM": 2472
+    "marketCapM": 2472,
+    "globalQuartile": "Q1",
+    "esgNote": 5.15,
+    "q1Axes": [
+      "Rentabilit?",
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-075",
@@ -222,7 +371,13 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Energy",
     "industry": "Oil, Gas & Consumable Fuels",
-    "marketCapM": 166074
+    "marketCapM": 166074,
+    "globalQuartile": "Q2",
+    "esgNote": 5.24,
+    "q1Axes": [
+      "Valeur",
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-076",
@@ -231,7 +386,14 @@ window.JeSuisAdditionalCards = [
     "country": "Espagne",
     "sector": "Financials",
     "industry": "Banks",
-    "marketCapM": 116915
+    "marketCapM": 116915,
+    "globalQuartile": "Q1",
+    "esgNote": 4.65,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-077",
@@ -240,7 +402,13 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Health Care",
     "industry": "Pharmaceuticals",
-    "marketCapM": 1622
+    "marketCapM": 1622,
+    "globalQuartile": "Q1",
+    "esgNote": null,
+    "q1Axes": [
+      "Valeur",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-078",
@@ -249,7 +417,13 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Information Technology",
     "industry": "Semiconductors & Semiconductor Equipment",
-    "marketCapM": 3286
+    "marketCapM": 3286,
+    "globalQuartile": "Q1",
+    "esgNote": 8.2,
+    "q1Axes": [
+      "R?visions",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-079",
@@ -258,7 +432,10 @@ window.JeSuisAdditionalCards = [
     "country": "FRANCE",
     "sector": "Utilities",
     "industry": "Electric Utilities",
-    "marketCapM": 27
+    "marketCapM": 27,
+    "globalQuartile": null,
+    "esgNote": null,
+    "q1Axes": []
   },
   {
     "id": "jesuis-080",
@@ -267,7 +444,14 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Communication Services",
     "industry": "Media",
-    "marketCapM": 442
+    "marketCapM": 442,
+    "globalQuartile": "Q1",
+    "esgNote": 3.39,
+    "q1Axes": [
+      "Valeur",
+      "Croissance",
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-081",
@@ -276,7 +460,13 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Consumer Discretionary",
     "industry": "Hotels, Restaurants & Leisure",
-    "marketCapM": 6710
+    "marketCapM": 6710,
+    "globalQuartile": "Q1",
+    "esgNote": 9.83,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?"
+    ]
   },
   {
     "id": "jesuis-082",
@@ -285,7 +475,12 @@ window.JeSuisAdditionalCards = [
     "country": "Irlande",
     "sector": "Consumer Staples",
     "industry": "Food Products",
-    "marketCapM": 4435
+    "marketCapM": 4435,
+    "globalQuartile": "Q1",
+    "esgNote": 5.83,
+    "q1Axes": [
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-083",
@@ -294,7 +489,12 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Energy",
     "industry": "Oil, Gas & Consumable Fuels",
-    "marketCapM": 1292
+    "marketCapM": 1292,
+    "globalQuartile": "Q2",
+    "esgNote": 1.99,
+    "q1Axes": [
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-084",
@@ -303,7 +503,14 @@ window.JeSuisAdditionalCards = [
     "country": "Pays-Bas",
     "sector": "Financials",
     "industry": "Insurance",
-    "marketCapM": 10977
+    "marketCapM": 10977,
+    "globalQuartile": "Q1",
+    "esgNote": 9.06,
+    "q1Axes": [
+      "Valeur",
+      "Risque",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-085",
@@ -312,7 +519,14 @@ window.JeSuisAdditionalCards = [
     "country": "Pays-Bas",
     "sector": "Health Care",
     "industry": "Biotechnology",
-    "marketCapM": 67565
+    "marketCapM": 67565,
+    "globalQuartile": "Q1",
+    "esgNote": 3.11,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-086",
@@ -321,7 +535,13 @@ window.JeSuisAdditionalCards = [
     "country": "Pays-Bas",
     "sector": "Information Technology",
     "industry": "Semiconductors & Semiconductor Equipment",
-    "marketCapM": 10976
+    "marketCapM": 10976,
+    "globalQuartile": "Q1",
+    "esgNote": 6.9,
+    "q1Axes": [
+      "Rentabilit?",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-087",
@@ -330,16 +550,24 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Utilities",
     "industry": "Electric Utilities",
-    "marketCapM": 97950
+    "marketCapM": 97950,
+    "globalQuartile": "Q1",
+    "esgNote": 6.8,
+    "q1Axes": [
+      "Rentabilit?"
+    ]
   },
   {
     "id": "jesuis-088",
     "answer": "Telekom Slovenije, D.d",
     "ticker": "TLSG SV Equity",
-    "country": "Slovénie",
+    "country": "SlovÃƒÂ©nie",
     "sector": "Communication Services",
     "industry": "Diversified Telecommunication Services",
-    "marketCapM": 908
+    "marketCapM": 908,
+    "globalQuartile": null,
+    "esgNote": null,
+    "q1Axes": []
   },
   {
     "id": "jesuis-089",
@@ -348,7 +576,14 @@ window.JeSuisAdditionalCards = [
     "country": "Espagne",
     "sector": "Consumer Discretionary",
     "industry": "Hotels, Restaurants & Leisure",
-    "marketCapM": 25997
+    "marketCapM": 25997,
+    "globalQuartile": "Q1",
+    "esgNote": 7.02,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-090",
@@ -357,7 +592,13 @@ window.JeSuisAdditionalCards = [
     "country": "Espagne",
     "sector": "Consumer Staples",
     "industry": "Personal Products",
-    "marketCapM": 3785
+    "marketCapM": 3785,
+    "globalQuartile": "Q1",
+    "esgNote": null,
+    "q1Axes": [
+      "Rentabilit?",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-091",
@@ -366,7 +607,13 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Energy",
     "industry": "Oil, Gas & Consumable Fuels",
-    "marketCapM": 66912
+    "marketCapM": 66912,
+    "globalQuartile": "Q2",
+    "esgNote": 4.71,
+    "q1Axes": [
+      "Risque",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-092",
@@ -375,7 +622,13 @@ window.JeSuisAdditionalCards = [
     "country": "Autriche",
     "sector": "Financials",
     "industry": "Banks",
-    "marketCapM": 11527
+    "marketCapM": 11527,
+    "globalQuartile": "Q1",
+    "esgNote": 4.66,
+    "q1Axes": [
+      "Rentabilit?",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-093",
@@ -384,7 +637,10 @@ window.JeSuisAdditionalCards = [
     "country": "Pays-Bas",
     "sector": "Health Care",
     "industry": "Biotechnology",
-    "marketCapM": 720
+    "marketCapM": 720,
+    "globalQuartile": null,
+    "esgNote": 2.52,
+    "q1Axes": []
   },
   {
     "id": "jesuis-094",
@@ -393,7 +649,13 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Information Technology",
     "industry": "Software",
-    "marketCapM": 1275
+    "marketCapM": 1275,
+    "globalQuartile": "Q1",
+    "esgNote": 6.36,
+    "q1Axes": [
+      "Rentabilit?",
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-095",
@@ -402,7 +664,14 @@ window.JeSuisAdditionalCards = [
     "country": "Autriche",
     "sector": "Utilities",
     "industry": "Electric Utilities",
-    "marketCapM": 5339
+    "marketCapM": 5339,
+    "globalQuartile": "Q1",
+    "esgNote": 3.03,
+    "q1Axes": [
+      "Valeur",
+      "Risque",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-096",
@@ -411,7 +680,13 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Communication Services",
     "industry": "Diversified Telecommunication Services",
-    "marketCapM": 1148
+    "marketCapM": 1148,
+    "globalQuartile": "Q1",
+    "esgNote": 3.74,
+    "q1Axes": [
+      "Rentabilit?",
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-097",
@@ -420,7 +695,14 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Consumer Discretionary",
     "industry": "Household Durables",
-    "marketCapM": 6913
+    "marketCapM": 6913,
+    "globalQuartile": "Q1",
+    "esgNote": 4.73,
+    "q1Axes": [
+      "Rentabilit?",
+      "R?visions",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-098",
@@ -429,7 +711,12 @@ window.JeSuisAdditionalCards = [
     "country": "Irlande",
     "sector": "Consumer Staples",
     "industry": "Food Products",
-    "marketCapM": 447
+    "marketCapM": 447,
+    "globalQuartile": "Q1",
+    "esgNote": null,
+    "q1Axes": [
+      "Valeur"
+    ]
   },
   {
     "id": "jesuis-099",
@@ -438,7 +725,13 @@ window.JeSuisAdditionalCards = [
     "country": "Espagne",
     "sector": "Energy",
     "industry": "Energy Equipment & Services",
-    "marketCapM": 2597
+    "marketCapM": 2597,
+    "globalQuartile": "Q2",
+    "esgNote": 6.81,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?"
+    ]
   },
   {
     "id": "jesuis-100",
@@ -447,7 +740,13 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Financials",
     "industry": "Banks",
-    "marketCapM": 47829
+    "marketCapM": 47829,
+    "globalQuartile": "Q1",
+    "esgNote": 8.62,
+    "q1Axes": [
+      "Valeur",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-101",
@@ -456,7 +755,13 @@ window.JeSuisAdditionalCards = [
     "country": "Espagne",
     "sector": "Health Care",
     "industry": "Biotechnology",
-    "marketCapM": 945
+    "marketCapM": 945,
+    "globalQuartile": "Q1",
+    "esgNote": 2.2,
+    "q1Axes": [
+      "Rentabilit?",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-102",
@@ -465,7 +770,13 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Information Technology",
     "industry": "Semiconductors & Semiconductor Equipment",
-    "marketCapM": 838
+    "marketCapM": 838,
+    "globalQuartile": "Q1",
+    "esgNote": 6.51,
+    "q1Axes": [
+      "Croissance",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-103",
@@ -474,7 +785,13 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Utilities",
     "industry": "Multi-Utilities",
-    "marketCapM": 5282
+    "marketCapM": 5282,
+    "globalQuartile": "Q1",
+    "esgNote": 3.75,
+    "q1Axes": [
+      "Valeur",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-104",
@@ -483,7 +800,14 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Communication Services",
     "industry": "Diversified Telecommunication Services",
-    "marketCapM": 128688
+    "marketCapM": 128688,
+    "globalQuartile": "Q1",
+    "esgNote": 2.95,
+    "q1Axes": [
+      "Croissance",
+      "Risque",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-105",
@@ -492,7 +816,14 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Consumer Discretionary",
     "industry": "Textiles, Apparel & Luxury Goods",
-    "marketCapM": 1382
+    "marketCapM": 1382,
+    "globalQuartile": "Q1",
+    "esgNote": 5.14,
+    "q1Axes": [
+      "Risque",
+      "R?visions",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-106",
@@ -501,7 +832,12 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Consumer Staples",
     "industry": "Household Products",
-    "marketCapM": 33225
+    "marketCapM": 33225,
+    "globalQuartile": "Q1",
+    "esgNote": 8.36,
+    "q1Axes": [
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-107",
@@ -510,16 +846,28 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Energy",
     "industry": "Energy Equipment & Services",
-    "marketCapM": 26745
+    "marketCapM": 26745,
+    "globalQuartile": "Q3",
+    "esgNote": 3.71,
+    "q1Axes": [
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-108",
     "answer": "NATIONAL BANK OF GREECE",
     "ticker": "ETE GA Equity",
-    "country": "Grèce",
+    "country": "GrÃƒÂ¨ce",
     "sector": "Financials",
     "industry": "Banks",
-    "marketCapM": 14434
+    "marketCapM": 14434,
+    "globalQuartile": "Q1",
+    "esgNote": null,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-109",
@@ -528,7 +876,12 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Health Care",
     "industry": "Pharmaceuticals",
-    "marketCapM": 3083
+    "marketCapM": 3083,
+    "globalQuartile": "Q1",
+    "esgNote": 4.7,
+    "q1Axes": [
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-110",
@@ -537,7 +890,13 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Information Technology",
     "industry": "Semiconductors & Semiconductor Equipment",
-    "marketCapM": 34133
+    "marketCapM": 34133,
+    "globalQuartile": "Q1",
+    "esgNote": 9.41,
+    "q1Axes": [
+      "R?visions",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-111",
@@ -546,7 +905,15 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Materials",
     "industry": "Chemicals",
-    "marketCapM": 5185
+    "marketCapM": 5185,
+    "globalQuartile": "Q1",
+    "esgNote": 1.96,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "Risque",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-112",
@@ -555,7 +922,13 @@ window.JeSuisAdditionalCards = [
     "country": "Espagne",
     "sector": "Utilities",
     "industry": "Electric Utilities",
-    "marketCapM": 43817
+    "marketCapM": 43817,
+    "globalQuartile": "Q2",
+    "esgNote": 8.57,
+    "q1Axes": [
+      "Rentabilit?",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-113",
@@ -564,7 +937,14 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Communication Services",
     "industry": "Media",
-    "marketCapM": 1773
+    "marketCapM": 1773,
+    "globalQuartile": "Q1",
+    "esgNote": 3.1,
+    "q1Axes": [
+      "Valeur",
+      "Risque",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-114",
@@ -573,7 +953,10 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Consumer Discretionary",
     "industry": "Specialty Retail",
-    "marketCapM": 2240
+    "marketCapM": 2240,
+    "globalQuartile": null,
+    "esgNote": null,
+    "q1Axes": []
   },
   {
     "id": "jesuis-115",
@@ -582,7 +965,15 @@ window.JeSuisAdditionalCards = [
     "country": "Pays-Bas",
     "sector": "Consumer Staples",
     "industry": "Beverages",
-    "marketCapM": 47700
+    "marketCapM": 47700,
+    "globalQuartile": "Q2",
+    "esgNote": 6.87,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "Risque",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-116",
@@ -591,7 +982,13 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Energy",
     "industry": "Oil, Gas & Consumable Fuels",
-    "marketCapM": 7253
+    "marketCapM": 7253,
+    "globalQuartile": "Q3",
+    "esgNote": 9.0,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?"
+    ]
   },
   {
     "id": "jesuis-117",
@@ -600,7 +997,13 @@ window.JeSuisAdditionalCards = [
     "country": "Irlande",
     "sector": "Financials",
     "industry": "Banks",
-    "marketCapM": 21253
+    "marketCapM": 21253,
+    "globalQuartile": "Q1",
+    "esgNote": 7.34,
+    "q1Axes": [
+      "Rentabilit?",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-118",
@@ -609,7 +1012,10 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Health Care",
     "industry": "Biotechnology",
-    "marketCapM": 1326
+    "marketCapM": 1326,
+    "globalQuartile": null,
+    "esgNote": 2.47,
+    "q1Axes": []
   },
   {
     "id": "jesuis-119",
@@ -618,7 +1024,15 @@ window.JeSuisAdditionalCards = [
     "country": "Finlande",
     "sector": "Information Technology",
     "industry": "Software",
-    "marketCapM": 1244
+    "marketCapM": 1244,
+    "globalQuartile": "Q1",
+    "esgNote": 3.83,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "R?visions",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-120",
@@ -627,7 +1041,14 @@ window.JeSuisAdditionalCards = [
     "country": "Autriche",
     "sector": "Materials",
     "industry": "Metals & Mining",
-    "marketCapM": 5678
+    "marketCapM": 5678,
+    "globalQuartile": "Q1",
+    "esgNote": 6.92,
+    "q1Axes": [
+      "Valeur",
+      "Croissance",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-121",
@@ -636,7 +1057,13 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Utilities",
     "industry": "Multi-Utilities",
-    "marketCapM": 2894
+    "marketCapM": 2894,
+    "globalQuartile": "Q2",
+    "esgNote": 3.03,
+    "q1Axes": [
+      "Valeur",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-122",
@@ -645,7 +1072,14 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Communication Services",
     "industry": "Media",
-    "marketCapM": 26319
+    "marketCapM": 26319,
+    "globalQuartile": "Q2",
+    "esgNote": 5.54,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-123",
@@ -654,7 +1088,14 @@ window.JeSuisAdditionalCards = [
     "country": "Espagne",
     "sector": "Consumer Discretionary",
     "industry": "Hotels, Restaurants & Leisure",
-    "marketCapM": 2639
+    "marketCapM": 2639,
+    "globalQuartile": "Q1",
+    "esgNote": 2.77,
+    "q1Axes": [
+      "Croissance",
+      "Risque",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-124",
@@ -663,7 +1104,14 @@ window.JeSuisAdditionalCards = [
     "country": "Portugal",
     "sector": "Consumer Staples",
     "industry": "Food & Staples Retailing",
-    "marketCapM": 4639
+    "marketCapM": 4639,
+    "globalQuartile": "Q2",
+    "esgNote": 3.52,
+    "q1Axes": [
+      "Croissance",
+      "Risque",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-125",
@@ -672,7 +1120,12 @@ window.JeSuisAdditionalCards = [
     "country": "Autriche",
     "sector": "Energy",
     "industry": "Oil, Gas & Consumable Fuels",
-    "marketCapM": 21484
+    "marketCapM": 21484,
+    "globalQuartile": "Q3",
+    "esgNote": 5.42,
+    "q1Axes": [
+      "Valeur"
+    ]
   },
   {
     "id": "jesuis-126",
@@ -681,7 +1134,12 @@ window.JeSuisAdditionalCards = [
     "country": "Autriche",
     "sector": "Financials",
     "industry": "Banks",
-    "marketCapM": 41057
+    "marketCapM": 41057,
+    "globalQuartile": "Q1",
+    "esgNote": 4.46,
+    "q1Axes": [
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-127",
@@ -690,7 +1148,14 @@ window.JeSuisAdditionalCards = [
     "country": "Espagne",
     "sector": "Health Care",
     "industry": "Pharmaceuticals",
-    "marketCapM": 3282
+    "marketCapM": 3282,
+    "globalQuartile": "Q1",
+    "esgNote": 2.19,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-128",
@@ -699,7 +1164,12 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Information Technology",
     "industry": "Semiconductors & Semiconductor Equipment",
-    "marketCapM": 58954
+    "marketCapM": 58954,
+    "globalQuartile": "Q1",
+    "esgNote": 7.93,
+    "q1Axes": [
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-129",
@@ -708,7 +1178,13 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Materials",
     "industry": "Chemicals",
-    "marketCapM": 2165
+    "marketCapM": 2165,
+    "globalQuartile": "Q1",
+    "esgNote": 8.21,
+    "q1Axes": [
+      "Valeur",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-130",
@@ -717,7 +1193,12 @@ window.JeSuisAdditionalCards = [
     "country": "Portugal",
     "sector": "Utilities",
     "industry": "Multi-Utilities",
-    "marketCapM": 2622
+    "marketCapM": 2622,
+    "globalQuartile": "Q2",
+    "esgNote": 6.41,
+    "q1Axes": [
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-131",
@@ -726,7 +1207,14 @@ window.JeSuisAdditionalCards = [
     "country": "Autriche",
     "sector": "Communication Services",
     "industry": "Diversified Telecommunication Services",
-    "marketCapM": 5614
+    "marketCapM": 5614,
+    "globalQuartile": "Q2",
+    "esgNote": null,
+    "q1Axes": [
+      "Valeur",
+      "Croissance",
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-132",
@@ -735,7 +1223,14 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Consumer Discretionary",
     "industry": "Leisure Products",
-    "marketCapM": 2934
+    "marketCapM": 2934,
+    "globalQuartile": "Q1",
+    "esgNote": 7.97,
+    "q1Axes": [
+      "Rentabilit?",
+      "R?visions",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-133",
@@ -744,7 +1239,10 @@ window.JeSuisAdditionalCards = [
     "country": "Pays-Bas",
     "sector": "Consumer Staples",
     "industry": "Beverages",
-    "marketCapM": 47866
+    "marketCapM": 47866,
+    "globalQuartile": "Q2",
+    "esgNote": 7.14,
+    "q1Axes": []
   },
   {
     "id": "jesuis-134",
@@ -753,7 +1251,12 @@ window.JeSuisAdditionalCards = [
     "country": "Pays-Bas",
     "sector": "Energy",
     "industry": "Energy Equipment & Services",
-    "marketCapM": 5955
+    "marketCapM": 5955,
+    "globalQuartile": "Q3",
+    "esgNote": 10.0,
+    "q1Axes": [
+      "Croissance"
+    ]
   },
   {
     "id": "jesuis-135",
@@ -762,7 +1265,12 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Financials",
     "industry": "Banks",
-    "marketCapM": 116928
+    "marketCapM": 116928,
+    "globalQuartile": "Q1",
+    "esgNote": 3.38,
+    "q1Axes": [
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-136",
@@ -771,7 +1279,14 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Health Care",
     "industry": "Health Care Equipment & Supplies",
-    "marketCapM": 968
+    "marketCapM": 968,
+    "globalQuartile": "Q1",
+    "esgNote": 4.07,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-137",
@@ -780,7 +1295,15 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Industrials",
     "industry": "Construction & Engineering",
-    "marketCapM": 25954
+    "marketCapM": 25954,
+    "globalQuartile": "Q1",
+    "esgNote": 7.83,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "R?visions",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-138",
@@ -789,7 +1312,12 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Information Technology",
     "industry": "Electronic Equipment, Instruments & Components",
-    "marketCapM": 685
+    "marketCapM": 685,
+    "globalQuartile": "Q2",
+    "esgNote": null,
+    "q1Axes": [
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-139",
@@ -798,7 +1326,14 @@ window.JeSuisAdditionalCards = [
     "country": "Portugal",
     "sector": "Materials",
     "industry": "Paper & Forest Products",
-    "marketCapM": 2097
+    "marketCapM": 2097,
+    "globalQuartile": "Q1",
+    "esgNote": 6.52,
+    "q1Axes": [
+      "Valeur",
+      "Rentabilit?",
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-140",
@@ -807,7 +1342,12 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Utilities",
     "industry": "Multi-Utilities",
-    "marketCapM": 26275
+    "marketCapM": 26275,
+    "globalQuartile": "Q2",
+    "esgNote": 3.92,
+    "q1Axes": [
+      "Croissance"
+    ]
   },
   {
     "id": "jesuis-141",
@@ -816,7 +1356,14 @@ window.JeSuisAdditionalCards = [
     "country": "Pays-Bas",
     "sector": "Communication Services",
     "industry": "Diversified Telecommunication Services",
-    "marketCapM": 17062
+    "marketCapM": 17062,
+    "globalQuartile": "Q2",
+    "esgNote": 7.89,
+    "q1Axes": [
+      "Rentabilit?",
+      "Risque",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-142",
@@ -825,7 +1372,12 @@ window.JeSuisAdditionalCards = [
     "country": "Espagne",
     "sector": "Consumer Discretionary",
     "industry": "Auto Components",
-    "marketCapM": 3421
+    "marketCapM": 3421,
+    "globalQuartile": "Q1",
+    "esgNote": 0.88,
+    "q1Axes": [
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-143",
@@ -834,7 +1386,13 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Consumer Staples",
     "industry": "Personal Products",
-    "marketCapM": 3032
+    "marketCapM": 3032,
+    "globalQuartile": "Q2",
+    "esgNote": 6.79,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?"
+    ]
   },
   {
     "id": "jesuis-144",
@@ -843,7 +1401,12 @@ window.JeSuisAdditionalCards = [
     "country": "Pays-Bas",
     "sector": "Energy",
     "industry": "Oil, Gas & Consumable Fuels",
-    "marketCapM": 6546
+    "marketCapM": 6546,
+    "globalQuartile": "Q3",
+    "esgNote": 7.34,
+    "q1Axes": [
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-145",
@@ -852,16 +1415,28 @@ window.JeSuisAdditionalCards = [
     "country": "Espagne",
     "sector": "Financials",
     "industry": "Banks",
-    "marketCapM": 75383
+    "marketCapM": 75383,
+    "globalQuartile": "Q1",
+    "esgNote": 8.82,
+    "q1Axes": [
+      "Rentabilit?",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-146",
     "answer": "Krka dd Novo Mesto",
     "ticker": "KRKG SV Equity",
-    "country": "Slovénie",
+    "country": "SlovÃƒÂ©nie",
     "sector": "Health Care",
     "industry": "Pharmaceuticals",
-    "marketCapM": 7500
+    "marketCapM": 7500,
+    "globalQuartile": "Q1",
+    "esgNote": null,
+    "q1Axes": [
+      "Rentabilit?",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-147",
@@ -870,7 +1445,14 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Industrials",
     "industry": "Commercial Services & Supplies",
-    "marketCapM": 1273
+    "marketCapM": 1273,
+    "globalQuartile": "Q1",
+    "esgNote": 4.36,
+    "q1Axes": [
+      "Valeur",
+      "Risque",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-148",
@@ -879,7 +1461,15 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Information Technology",
     "industry": "IT Services",
-    "marketCapM": 4743
+    "marketCapM": 4743,
+    "globalQuartile": "Q2",
+    "esgNote": 7.83,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "Risque",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-149",
@@ -888,7 +1478,15 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Materials",
     "industry": "Chemicals",
-    "marketCapM": 5956
+    "marketCapM": 5956,
+    "globalQuartile": "Q1",
+    "esgNote": 2.41,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "R?visions",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-150",
@@ -897,7 +1495,13 @@ window.JeSuisAdditionalCards = [
     "country": "Espagne",
     "sector": "Utilities",
     "industry": "Gas Utilities",
-    "marketCapM": 29135
+    "marketCapM": 29135,
+    "globalQuartile": "Q2",
+    "esgNote": 6.99,
+    "q1Axes": [
+      "Rentabilit?",
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-151",
@@ -906,7 +1510,10 @@ window.JeSuisAdditionalCards = [
     "country": "Portugal",
     "sector": "Communication Services",
     "industry": "Diversified Telecommunication Services",
-    "marketCapM": 81
+    "marketCapM": 81,
+    "globalQuartile": null,
+    "esgNote": null,
+    "q1Axes": []
   },
   {
     "id": "jesuis-152",
@@ -915,7 +1522,14 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Consumer Discretionary",
     "industry": "Textiles, Apparel & Luxury Goods",
-    "marketCapM": 28803
+    "marketCapM": 28803,
+    "globalQuartile": "Q1",
+    "esgNote": 6.32,
+    "q1Axes": [
+      "Rentabilit?",
+      "R?visions",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-153",
@@ -924,7 +1538,14 @@ window.JeSuisAdditionalCards = [
     "country": "Finlande",
     "sector": "Consumer Staples",
     "industry": "Food & Staples Retailing",
-    "marketCapM": 11114
+    "marketCapM": 11114,
+    "globalQuartile": "Q2",
+    "esgNote": 9.4,
+    "q1Axes": [
+      "Risque",
+      "R?visions",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-154",
@@ -933,7 +1554,12 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Energy",
     "industry": "Energy Equipment & Services",
-    "marketCapM": 9673
+    "marketCapM": 9673,
+    "globalQuartile": "Q4",
+    "esgNote": 5.57,
+    "q1Axes": [
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-155",
@@ -942,7 +1568,10 @@ window.JeSuisAdditionalCards = [
     "country": "Irlande",
     "sector": "Financials",
     "industry": "Banks",
-    "marketCapM": 16458
+    "marketCapM": 16458,
+    "globalQuartile": "Q1",
+    "esgNote": 7.02,
+    "q1Axes": []
   },
   {
     "id": "jesuis-156",
@@ -951,7 +1580,13 @@ window.JeSuisAdditionalCards = [
     "country": "Irlande",
     "sector": "Health Care",
     "industry": "Health Care Providers & Services",
-    "marketCapM": 1114
+    "marketCapM": 1114,
+    "globalQuartile": "Q2",
+    "esgNote": 10.0,
+    "q1Axes": [
+      "Croissance",
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-157",
@@ -960,7 +1595,10 @@ window.JeSuisAdditionalCards = [
     "country": "Pays-Bas",
     "sector": "Industrials",
     "industry": "Aerospace & Defense",
-    "marketCapM": 8466
+    "marketCapM": 8466,
+    "globalQuartile": null,
+    "esgNote": null,
+    "q1Axes": []
   },
   {
     "id": "jesuis-158",
@@ -969,7 +1607,15 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Information Technology",
     "industry": "IT Services",
-    "marketCapM": 519
+    "marketCapM": 519,
+    "globalQuartile": "Q2",
+    "esgNote": 1.82,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "Risque",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-159",
@@ -978,7 +1624,13 @@ window.JeSuisAdditionalCards = [
     "country": "Pays-Bas",
     "sector": "Materials",
     "industry": "Chemicals",
-    "marketCapM": 1474
+    "marketCapM": 1474,
+    "globalQuartile": "Q1",
+    "esgNote": 3.25,
+    "q1Axes": [
+      "Risque",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-160",
@@ -987,7 +1639,12 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Utilities",
     "industry": "Gas Utilities",
-    "marketCapM": 3724
+    "marketCapM": 3724,
+    "globalQuartile": "Q2",
+    "esgNote": 4.09,
+    "q1Axes": [
+      "Valeur"
+    ]
   },
   {
     "id": "jesuis-161",
@@ -996,7 +1653,14 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Communication Services",
     "industry": "Media",
-    "marketCapM": 1834
+    "marketCapM": 1834,
+    "globalQuartile": "Q2",
+    "esgNote": 2.79,
+    "q1Axes": [
+      "Valeur",
+      "Risque",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-162",
@@ -1005,7 +1669,14 @@ window.JeSuisAdditionalCards = [
     "country": "Irlande",
     "sector": "Consumer Discretionary",
     "industry": "Household Durables",
-    "marketCapM": 1091
+    "marketCapM": 1091,
+    "globalQuartile": "Q1",
+    "esgNote": 6.92,
+    "q1Axes": [
+      "Croissance",
+      "Risque",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-163",
@@ -1014,7 +1685,10 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Consumer Staples",
     "industry": "Household Products",
-    "marketCapM": 33225
+    "marketCapM": 33225,
+    "globalQuartile": "Q2",
+    "esgNote": 8.36,
+    "q1Axes": []
   },
   {
     "id": "jesuis-164",
@@ -1023,7 +1697,10 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Energy",
     "industry": "Energy Equipment & Services",
-    "marketCapM": 5967
+    "marketCapM": 5967,
+    "globalQuartile": "Q4",
+    "esgNote": 9.84,
+    "q1Axes": []
   },
   {
     "id": "jesuis-165",
@@ -1032,7 +1709,13 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Financials",
     "industry": "Diversified Financial Services",
-    "marketCapM": 15173
+    "marketCapM": 15173,
+    "globalQuartile": "Q1",
+    "esgNote": 6.8,
+    "q1Axes": [
+      "Rentabilit?",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-166",
@@ -1041,7 +1724,13 @@ window.JeSuisAdditionalCards = [
     "country": "Islande",
     "sector": "Health Care",
     "industry": "Health Care Equipment & Supplies",
-    "marketCapM": 1570
+    "marketCapM": 1570,
+    "globalQuartile": "Q2",
+    "esgNote": null,
+    "q1Axes": [
+      "Croissance",
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-167",
@@ -1050,7 +1739,12 @@ window.JeSuisAdditionalCards = [
     "country": "Espagne",
     "sector": "Industrials",
     "industry": "Construction & Engineering",
-    "marketCapM": 22495
+    "marketCapM": 22495,
+    "globalQuartile": "Q1",
+    "esgNote": 6.78,
+    "q1Axes": [
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-168",
@@ -1059,7 +1753,12 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Information Technology",
     "industry": "Electronic Equipment, Instruments & Components",
-    "marketCapM": 2052
+    "marketCapM": 2052,
+    "globalQuartile": "Q2",
+    "esgNote": 5.3,
+    "q1Axes": [
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-169",
@@ -1068,7 +1767,13 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Materials",
     "industry": "Construction Materials",
-    "marketCapM": 7723
+    "marketCapM": 7723,
+    "globalQuartile": "Q2",
+    "esgNote": 1.47,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?"
+    ]
   },
   {
     "id": "jesuis-170",
@@ -1077,7 +1782,14 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Utilities",
     "industry": "Multi-Utilities",
-    "marketCapM": 6782
+    "marketCapM": 6782,
+    "globalQuartile": "Q2",
+    "esgNote": 3.67,
+    "q1Axes": [
+      "Valeur",
+      "Croissance",
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-171",
@@ -1086,7 +1798,12 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Communication Services",
     "industry": "Diversified Telecommunication Services",
-    "marketCapM": 5354
+    "marketCapM": 5354,
+    "globalQuartile": "Q2",
+    "esgNote": null,
+    "q1Axes": [
+      "Valeur"
+    ]
   },
   {
     "id": "jesuis-172",
@@ -1095,7 +1812,14 @@ window.JeSuisAdditionalCards = [
     "country": "Pays-Bas",
     "sector": "Consumer Discretionary",
     "industry": "Multiline Retail",
-    "marketCapM": 66454
+    "marketCapM": 66454,
+    "globalQuartile": "Q1",
+    "esgNote": 7.23,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-173",
@@ -1104,7 +1828,10 @@ window.JeSuisAdditionalCards = [
     "country": "Pays-Bas",
     "sector": "Consumer Staples",
     "industry": "Food Products",
-    "marketCapM": 23104
+    "marketCapM": 23104,
+    "globalQuartile": null,
+    "esgNote": 2.35,
+    "q1Axes": []
   },
   {
     "id": "jesuis-174",
@@ -1113,7 +1840,10 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Energy",
     "industry": "Energy Equipment & Services",
-    "marketCapM": 4047
+    "marketCapM": 4047,
+    "globalQuartile": "Q4",
+    "esgNote": 6.52,
+    "q1Axes": []
   },
   {
     "id": "jesuis-175",
@@ -1122,7 +1852,13 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Financials",
     "industry": "Banks",
-    "marketCapM": 46761
+    "marketCapM": 46761,
+    "globalQuartile": "Q1",
+    "esgNote": 7.11,
+    "q1Axes": [
+      "Valeur",
+      "Rentabilit?"
+    ]
   },
   {
     "id": "jesuis-176",
@@ -1131,7 +1867,14 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Health Care",
     "industry": "Health Care Equipment & Supplies",
-    "marketCapM": 1979
+    "marketCapM": 1979,
+    "globalQuartile": "Q2",
+    "esgNote": 6.11,
+    "q1Axes": [
+      "Valeur",
+      "R?visions",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-177",
@@ -1140,7 +1883,14 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Industrials",
     "industry": "Construction & Engineering",
-    "marketCapM": 4572
+    "marketCapM": 4572,
+    "globalQuartile": "Q1",
+    "esgNote": 4.67,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-178",
@@ -1149,7 +1899,12 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Information Technology",
     "industry": "IT Services",
-    "marketCapM": 4878
+    "marketCapM": 4878,
+    "globalQuartile": "Q2",
+    "esgNote": 5.46,
+    "q1Axes": [
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-179",
@@ -1158,7 +1913,13 @@ window.JeSuisAdditionalCards = [
     "country": "Luxembourg",
     "sector": "Materials",
     "industry": "Metals & Mining",
-    "marketCapM": 2303
+    "marketCapM": 2303,
+    "globalQuartile": "Q2",
+    "esgNote": 8.59,
+    "q1Axes": [
+      "Valeur",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-180",
@@ -1167,7 +1928,14 @@ window.JeSuisAdditionalCards = [
     "country": "Autriche",
     "sector": "Utilities",
     "industry": "Electric Utilities",
-    "marketCapM": 11689
+    "marketCapM": 11689,
+    "globalQuartile": "Q2",
+    "esgNote": 6.22,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-181",
@@ -1176,7 +1944,13 @@ window.JeSuisAdditionalCards = [
     "country": "Espagne",
     "sector": "Communication Services",
     "industry": "Media",
-    "marketCapM": 1423
+    "marketCapM": 1423,
+    "globalQuartile": "Q2",
+    "esgNote": 4.51,
+    "q1Axes": [
+      "Risque",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-182",
@@ -1185,7 +1959,13 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Consumer Discretionary",
     "industry": "Textiles, Apparel & Luxury Goods",
-    "marketCapM": 850
+    "marketCapM": 850,
+    "globalQuartile": "Q1",
+    "esgNote": 6.0,
+    "q1Axes": [
+      "R?visions",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-183",
@@ -1194,7 +1974,15 @@ window.JeSuisAdditionalCards = [
     "country": "Belgique",
     "sector": "Consumer Staples",
     "industry": "Food Products",
-    "marketCapM": 12252
+    "marketCapM": 12252,
+    "globalQuartile": "Q2",
+    "esgNote": 2.58,
+    "q1Axes": [
+      "Croissance",
+      "Rentabilit?",
+      "R?visions",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-184",
@@ -1203,7 +1991,10 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Energy",
     "industry": "Energy Equipment & Services",
-    "marketCapM": 734
+    "marketCapM": 734,
+    "globalQuartile": "Q4",
+    "esgNote": 7.16,
+    "q1Axes": []
   },
   {
     "id": "jesuis-185",
@@ -1212,7 +2003,12 @@ window.JeSuisAdditionalCards = [
     "country": "Pays-Bas",
     "sector": "Financials",
     "industry": "Banks",
-    "marketCapM": 75992
+    "marketCapM": 75992,
+    "globalQuartile": "Q1",
+    "esgNote": 5.2,
+    "q1Axes": [
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-186",
@@ -1221,7 +2017,13 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Health Care",
     "industry": "Health Care Technology",
-    "marketCapM": 443
+    "marketCapM": 443,
+    "globalQuartile": "Q2",
+    "esgNote": null,
+    "q1Axes": [
+      "Valeur",
+      "Rentabilit?"
+    ]
   },
   {
     "id": "jesuis-187",
@@ -1230,7 +2032,10 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Industrials",
     "industry": "Electrical Equipment",
-    "marketCapM": 1124
+    "marketCapM": 1124,
+    "globalQuartile": null,
+    "esgNote": 4.44,
+    "q1Axes": []
   },
   {
     "id": "jesuis-188",
@@ -1239,7 +2044,12 @@ window.JeSuisAdditionalCards = [
     "country": "Espagne",
     "sector": "Information Technology",
     "industry": "IT Services",
-    "marketCapM": 11809
+    "marketCapM": 11809,
+    "globalQuartile": "Q2",
+    "esgNote": 6.65,
+    "q1Axes": [
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-189",
@@ -1248,7 +2058,13 @@ window.JeSuisAdditionalCards = [
     "country": "Belgique",
     "sector": "Materials",
     "industry": "Metals & Mining",
-    "marketCapM": 2125
+    "marketCapM": 2125,
+    "globalQuartile": "Q2",
+    "esgNote": 5.67,
+    "q1Axes": [
+      "Valeur",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-190",
@@ -1257,7 +2073,13 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Utilities",
     "industry": "Gas Utilities",
-    "marketCapM": 20387
+    "marketCapM": 20387,
+    "globalQuartile": "Q3",
+    "esgNote": 4.75,
+    "q1Axes": [
+      "Rentabilit?",
+      "Risque"
+    ]
   },
   {
     "id": "jesuis-191",
@@ -1266,7 +2088,12 @@ window.JeSuisAdditionalCards = [
     "country": "Finlande",
     "sector": "Communication Services",
     "industry": "Media",
-    "marketCapM": 1403
+    "marketCapM": 1403,
+    "globalQuartile": "Q2",
+    "esgNote": null,
+    "q1Axes": [
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-192",
@@ -1275,7 +2102,10 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Consumer Discretionary",
     "industry": "Household Durables",
-    "marketCapM": 194
+    "marketCapM": 194,
+    "globalQuartile": null,
+    "esgNote": null,
+    "q1Axes": []
   },
   {
     "id": "jesuis-193",
@@ -1284,7 +2114,12 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Consumer Staples",
     "industry": "Personal Products",
-    "marketCapM": 245085
+    "marketCapM": 245085,
+    "globalQuartile": "Q2",
+    "esgNote": 4.08,
+    "q1Axes": [
+      "Rentabilit?"
+    ]
   },
   {
     "id": "jesuis-194",
@@ -1293,7 +2128,10 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Energy",
     "industry": "Oil, Gas & Consumable Fuels",
-    "marketCapM": 111
+    "marketCapM": 111,
+    "globalQuartile": null,
+    "esgNote": null,
+    "q1Axes": []
   },
   {
     "id": "jesuis-195",
@@ -1302,7 +2140,13 @@ window.JeSuisAdditionalCards = [
     "country": "Espagne",
     "sector": "Financials",
     "industry": "Banks",
-    "marketCapM": 147819
+    "marketCapM": 147819,
+    "globalQuartile": "Q1",
+    "esgNote": 5.33,
+    "q1Axes": [
+      "Valeur",
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-196",
@@ -1311,7 +2155,13 @@ window.JeSuisAdditionalCards = [
     "country": "Allemagne",
     "sector": "Health Care",
     "industry": "Pharmaceuticals",
-    "marketCapM": 52320
+    "marketCapM": 52320,
+    "globalQuartile": "Q2",
+    "esgNote": 5.3,
+    "q1Axes": [
+      "Valeur",
+      "Momentum"
+    ]
   },
   {
     "id": "jesuis-197",
@@ -1320,7 +2170,12 @@ window.JeSuisAdditionalCards = [
     "country": "Autriche",
     "sector": "Industrials",
     "industry": "Construction & Engineering",
-    "marketCapM": 13043
+    "marketCapM": 13043,
+    "globalQuartile": "Q1",
+    "esgNote": null,
+    "q1Axes": [
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-198",
@@ -1329,7 +2184,10 @@ window.JeSuisAdditionalCards = [
     "country": "France",
     "sector": "Information Technology",
     "industry": "IT Services",
-    "marketCapM": 21
+    "marketCapM": 21,
+    "globalQuartile": null,
+    "esgNote": null,
+    "q1Axes": []
   },
   {
     "id": "jesuis-199",
@@ -1338,7 +2196,12 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Utilities",
     "industry": "Gas Utilities",
-    "marketCapM": 597
+    "marketCapM": 597,
+    "globalQuartile": "Q3",
+    "esgNote": 3.17,
+    "q1Axes": [
+      "R?visions"
+    ]
   },
   {
     "id": "jesuis-200",
@@ -1347,6 +2210,12 @@ window.JeSuisAdditionalCards = [
     "country": "Italie",
     "sector": "Communication Services",
     "industry": "Diversified Telecommunication Services",
-    "marketCapM": 11910
+    "marketCapM": 11910,
+    "globalQuartile": "Q2",
+    "esgNote": null,
+    "q1Axes": [
+      "Valeur",
+      "Momentum"
+    ]
   }
 ];

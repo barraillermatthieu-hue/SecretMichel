@@ -8,8 +8,6 @@
   const ROUND_SECONDS = 15;
   const CLUE_SECONDS = 3;
   const BUZZ_SECONDS = 5;
-  const MUSIC_MELODY = [523.25, 659.25, 783.99, null, 659.25, 783.99, 880, null, 523.25, 659.25, 783.99, 1046.5, 880, 783.99, 659.25, null];
-  const MUSIC_BASS = [130.81, null, null, null, 174.61, null, null, null, 196, null, null, null, 164.81, null, null, null];
   const modes = [MODE_TRAIT, MODE_JE_SUIS];
   const screens = {
     home: document.getElementById("home-screen"),
@@ -31,8 +29,6 @@
   let activeLeaderboardMode = MODE_TRAIT;
   let storage = createDefaultStorage();
   let musicAudio = null;
-  let musicTimer = 0;
-  let musicStep = 0;
 
   function createDefaultStorage() {
     return {
@@ -153,69 +149,48 @@
     if ("vibrate" in navigator) navigator.vibrate(pattern);
   }
 
-  function playMusicTone(frequency, duration, volume, type) {
-    const oscillator = musicAudio.createOscillator();
-    const gain = musicAudio.createGain();
-    const start = musicAudio.currentTime;
-    oscillator.type = type;
-    oscillator.frequency.value = frequency;
-    gain.gain.setValueAtTime(0.0001, start);
-    gain.gain.exponentialRampToValueAtTime(volume, start + 0.015);
-    gain.gain.exponentialRampToValueAtTime(0.0001, start + duration);
-    oscillator.connect(gain);
-    gain.connect(musicAudio.destination);
-    oscillator.start(start);
-    oscillator.stop(start + duration + 0.01);
-  }
-
-  function playMusicStep() {
-    if (!musicAudio || musicAudio.state !== "running") return;
-    const step = musicStep % MUSIC_MELODY.length;
-    if (MUSIC_MELODY[step]) playMusicTone(MUSIC_MELODY[step], 0.2, 0.035, "triangle");
-    if (MUSIC_BASS[step]) playMusicTone(MUSIC_BASS[step], 0.32, 0.045, "sine");
-    musicStep++;
+  async function startMusic() {
+    const button = $("music-toggle");
+    if (!musicAudio) {
+      musicAudio = new Audio(new URL("Arcade High Score.mp3", document.baseURI).href);
+      musicAudio.loop = true;
+    }
+    button.disabled = true;
+    try {
+      await musicAudio.play();
+    } catch (error) {
+      if (error.name === "NotAllowedError") {
+        button.textContent = "♫ MUSIQUE : CLIQUER";
+      } else {
+        console.error("Impossible de démarrer la musique.", error);
+        button.textContent = "MUSIQUE INDISPONIBLE";
+      }
+      button.setAttribute("aria-pressed", "false");
+      button.disabled = false;
+      return;
+    }
+    button.textContent = "♫ MUSIQUE : ON";
+    button.setAttribute("aria-pressed", "true");
+    button.disabled = false;
   }
 
   async function toggleMusic() {
     const button = $("music-toggle");
-    if (musicTimer) {
-      window.clearInterval(musicTimer);
-      musicTimer = 0;
-      try {
-        await musicAudio.suspend();
-      } catch (error) {
-        console.error("Impossible de mettre la musique en pause.", error);
-        button.textContent = "MUSIQUE INDISPONIBLE";
-        button.setAttribute("aria-pressed", "false");
-        return;
-      }
+    if (musicAudio && !musicAudio.paused) {
+      musicAudio.pause();
       button.textContent = "♫ MUSIQUE : OFF";
       button.setAttribute("aria-pressed", "false");
       return;
     }
+    await startMusic();
+  }
 
-    const AudioContextConstructor = window.AudioContext || window.webkitAudioContext;
-    if (!AudioContextConstructor) {
-      button.textContent = "MUSIQUE NON DISPONIBLE";
-      button.disabled = true;
-      return;
-    }
-    if (!musicAudio) musicAudio = new AudioContextConstructor();
-    button.disabled = true;
-    try {
-      await musicAudio.resume();
-    } catch (error) {
-      console.error("Impossible de démarrer la musique.", error);
-      button.textContent = "MUSIQUE INDISPONIBLE";
-      button.disabled = false;
-      return;
-    }
-    musicStep = 0;
-    playMusicStep();
-    musicTimer = window.setInterval(playMusicStep, 250);
-    button.textContent = "♫ MUSIQUE : ON";
-    button.setAttribute("aria-pressed", "true");
-    button.disabled = false;
+  function startMusicAfterGesture(event) {
+    document.removeEventListener("pointerdown", startMusicAfterGesture);
+    document.removeEventListener("keydown", startMusicAfterGesture);
+    const button = $("music-toggle");
+    if (event.target === button || button.contains(event.target)) return;
+    startMusic();
   }
 
   function shuffle(items) {
@@ -381,10 +356,26 @@
     const formattedCap = cap >= 1000
       ? `${new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 1 }).format(cap / 1000)} milliards d'euros`
       : `${new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 0 }).format(cap)} millions d'euros`;
+    const scoreClues = [];
+    if (/^Q[1-4]$/.test(card.globalQuartile)) {
+      scoreClues.push(`Je me situe dans le quartile ${card.globalQuartile} du score global.`);
+    }
+    if (Number.isFinite(card.esgNote) && card.esgNote > 7) {
+      scoreClues.push("Ma note ESG est supérieure à 7.");
+    }
+    const scoreClue = scoreClues.length
+      ? shuffle(scoreClues)[0]
+      : `Le pays associé à ma société est ${card.country}.`;
+    const axisClues = Array.isArray(card.q1Axes) ? card.q1Axes : [];
+    const nextClue = axisClues.length
+      ? `Je suis dans le quartile 1 sur l'axe « ${shuffle(axisClues)[0]} ».`
+      : scoreClues.length
+        ? `Le pays associé à ma société est ${card.country}.`
+        : `Mon activité se rattache à « ${card.industry} ».`;
     return [
       `Je fais partie du secteur « ${card.sector} » en zone euro.`,
-      `Mon activité se rattache à « ${card.industry} ».`,
-      `Le pays associé à ma société est ${card.country}.`,
+      scoreClue,
+      nextClue,
       `Ma capitalisation boursière est d'environ ${formattedCap}.`,
       `Mon code de marché est « ${card.ticker} ».`
     ];
@@ -1307,6 +1298,9 @@
   $("player-name").addEventListener("change", syncPlayerName);
   $("gallery-button").addEventListener("click", showGallery);
   $("music-toggle").addEventListener("click", toggleMusic);
+  document.addEventListener("pointerdown", startMusicAfterGesture);
+  document.addEventListener("keydown", startMusicAfterGesture);
   $("gallery-back").addEventListener("click", () => showScreen("home"));
   loadStorage();
+  startMusic();
 })();
