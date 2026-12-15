@@ -193,6 +193,62 @@
     startMusic();
   }
 
+  function supabaseSettings() {
+    const config = window.SUPABASE_CONFIG;
+    if (!config || typeof config.url !== "string" || typeof config.publishableKey !== "string") {
+      throw new Error("La configuration Supabase est absente ou invalide.");
+    }
+    return {
+      endpoint: `${config.url.replace(/\/+$/, "")}/rest/v1/high_scores`,
+      publishableKey: config.publishableKey
+    };
+  }
+
+  async function fetchGlobalScores(mode) {
+    const settings = supabaseSettings();
+    const url = new URL(settings.endpoint);
+    url.searchParams.set("select", "player_name,score,played_at");
+    url.searchParams.set("game_mode", `eq.${mode}`);
+    url.searchParams.set("order", "score.desc,played_at.asc");
+    url.searchParams.set("limit", "10");
+    const response = await fetch(url, {
+      headers: { apikey: settings.publishableKey }
+    });
+    if (!response.ok) {
+      const details = await response.text();
+      throw new Error(`Lecture du classement Supabase impossible (${response.status}): ${details}`);
+    }
+    const entries = await response.json();
+    if (!Array.isArray(entries)) throw new Error("Le classement Supabase a un format invalide.");
+    return entries.map(entry => {
+      if (typeof entry.player_name !== "string" || !Number.isFinite(entry.score)) {
+        throw new Error("Une entrée du classement Supabase est invalide.");
+      }
+      return { name: entry.player_name, score: entry.score };
+    });
+  }
+
+  async function submitGlobalScore(mode, entry) {
+    const settings = supabaseSettings();
+    const response = await fetch(settings.endpoint, {
+      method: "POST",
+      headers: {
+        apikey: settings.publishableKey,
+        "Content-Type": "application/json",
+        Prefer: "return=minimal"
+      },
+      body: JSON.stringify({
+        game_mode: mode,
+        player_name: entry.name,
+        score: entry.score
+      })
+    });
+    if (!response.ok) {
+      const details = await response.text();
+      throw new Error(`Envoi du score à Supabase impossible (${response.status}): ${details}`);
+    }
+  }
+
   function shuffle(items) {
     const result = items.slice();
     for (let index = result.length - 1; index > 0; index--) {
@@ -1167,6 +1223,7 @@
   function endGame() {
     if (!state || state.finished) return;
     state.finished = true;
+    const finishedState = state;
     stopTimers();
     const board = boardFor(state.mode);
     const gameOver = state.lives === 0;
@@ -1192,9 +1249,24 @@
         ? `Les ${clueCards.length} fiches sont passées. On rejoue ?`
         : "Toute l'équipe est passée. On relance une partie ?";
     $("final-score").textContent = String(state.score).padStart(4, "0");
-    $("record-message").textContent = isRecord
+    const recordSummary = isRecord
       ? "NOUVEAU HIGH SCORE !"
       : `HIGH SCORE : ${String(board.best).padStart(4, "0")} PTS`;
+    $("record-message").textContent = state.score > 0
+      ? `${recordSummary} · SYNCHRONISATION EN COURS…`
+      : recordSummary;
+    if (state.score > 0) {
+      submitGlobalScore(state.mode, { name: state.playerName, score: state.score })
+        .then(() => {
+          if (state !== finishedState || screens.end.classList.contains("hidden")) return;
+          $("record-message").textContent = `${recordSummary} · ENREGISTRÉ EN LIGNE`;
+        })
+        .catch(error => {
+          console.error("Impossible d'enregistrer le score dans Supabase.", error);
+          if (state !== finishedState || screens.end.classList.contains("hidden")) return;
+          $("record-message").textContent = `${recordSummary} · CONSERVÉ EN LOCAL UNIQUEMENT`;
+        });
+    }
     $("final-rounds").textContent = String(state.rounds);
     $("final-rounds-label").textContent = state.mode === MODE_JE_SUIS ? "FICHES VUES" : "PORTRAITS VUS";
     $("final-combo").textContent = `×${state.bestCombo}`;
@@ -1205,7 +1277,29 @@
     showScreen("end");
   }
 
-  function showLeaderboard(mode) {
+  function renderLeaderboardEntries(list, entries, emptyMessage) {
+    list.replaceChildren();
+    if (entries.length === 0) {
+      const empty = document.createElement("li");
+      empty.className = "leaderboard-empty";
+      empty.textContent = emptyMessage;
+      list.append(empty);
+      return;
+    }
+    entries.forEach(entry => {
+      const item = document.createElement("li");
+      const player = document.createElement("span");
+      player.className = "leaderboard-player";
+      player.textContent = entry.name;
+      const score = document.createElement("span");
+      score.className = "leaderboard-score";
+      score.textContent = `${String(entry.score).padStart(4, "0")} PTS`;
+      item.append(player, score);
+      list.append(item);
+    });
+  }
+
+  async function showLeaderboard(mode) {
     activeLeaderboardMode = mode;
     const board = boardFor(mode);
     const tabs = [
@@ -1213,28 +1307,29 @@
       [MODE_JE_SUIS, "leaderboard-jesuis-tab"]
     ];
     tabs.forEach(([tabMode, id]) => $(id).classList.toggle("active", tabMode === mode));
-    $("leaderboard-best").textContent = String(board.best).padStart(4, "0");
     const list = $("leaderboard-list");
     list.replaceChildren();
-    if (board.top10.length === 0) {
-      const empty = document.createElement("li");
-      empty.className = "leaderboard-empty";
-      empty.textContent = "Pas encore de score. Lance une partie pour inscrire le premier !";
-      list.append(empty);
-    } else {
-      board.top10.forEach(entry => {
-        const item = document.createElement("li");
-        const player = document.createElement("span");
-        player.className = "leaderboard-player";
-        player.textContent = entry.name;
-        const score = document.createElement("span");
-        score.className = "leaderboard-score";
-        score.textContent = `${String(entry.score).padStart(4, "0")} PTS`;
-        item.append(player, score);
-        list.append(item);
-      });
-    }
+    const loading = document.createElement("li");
+    loading.className = "leaderboard-empty";
+    loading.textContent = "Chargement du classement en ligne…";
+    list.append(loading);
+    $("leaderboard-best").textContent = "----";
     showScreen("leaderboard");
+    try {
+      const entries = await fetchGlobalScores(mode);
+      if (activeLeaderboardMode !== mode) return;
+      $("leaderboard-best").textContent = String(entries[0] ? entries[0].score : 0).padStart(4, "0");
+      renderLeaderboardEntries(list, entries, "Pas encore de score en ligne pour ce jeu.");
+    } catch (error) {
+      console.error("Impossible de charger le classement global.", error);
+      if (activeLeaderboardMode !== mode) return;
+      $("leaderboard-best").textContent = String(board.best).padStart(4, "0");
+      renderLeaderboardEntries(list, board.top10, "Aucun score local disponible.");
+      const status = document.createElement("li");
+      status.className = "leaderboard-empty";
+      status.textContent = "Classement en ligne indisponible : affichage des scores locaux.";
+      list.prepend(status);
+    }
   }
 
   function showGallery() {
