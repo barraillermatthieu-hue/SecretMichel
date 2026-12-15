@@ -118,7 +118,7 @@
 
   function updateTopBest(mode) {
     const labels = {
-      [MODE_TRAIT]: "RECORD · TRAIT",
+      [MODE_TRAIT]: "RECORD · WTN",
       [MODE_JE_SUIS]: "RECORD · JE SUIS"
     };
     $("top-best-label").textContent = labels[mode] || labels[MODE_TRAIT];
@@ -1271,7 +1271,7 @@
     $("final-rounds-label").textContent = state.mode === MODE_JE_SUIS ? "FICHES VUES" : "PORTRAITS VUS";
     $("final-combo").textContent = `×${state.bestCombo}`;
     $("replay-button").querySelector("span").textContent = {
-      [MODE_TRAIT]: "REJOUER TRAIT POUR TRAIT",
+      [MODE_TRAIT]: "REJOUER À WHAT'S THE NAME",
       [MODE_JE_SUIS]: "REJOUER AU JE SUIS"
     }[state.mode];
     showScreen("end");
@@ -1374,7 +1374,7 @@
 
   $("home-portrait").innerHTML = members[0].portrait(2, false);
   $("start-button").addEventListener("click", () => startGame(MODE_TRAIT));
-  $("je-suis-start-button").querySelector("span").textContent = `JE SUIS... · ${clueCards.length} FICHES`;
+  $("je-suis-start-button").querySelector("span").textContent = "JE SUIS...";
   $("je-suis-start-button").addEventListener("click", () => startGame(MODE_JE_SUIS));
   $("replay-button").addEventListener("click", () => {
     const mode = state ? state.mode : MODE_TRAIT;
